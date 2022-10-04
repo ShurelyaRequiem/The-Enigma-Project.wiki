@@ -1,4 +1,5 @@
-**## Source Control**
+## Source Control
+
 Github is a developer's tool that holds the code and base assets among other things, allowing for easy and reliable collaboration efforts, and allows you to seamlessly clone and edit repositories, allowing for multiple users to change the innate program.
 
 Gitbash is a software to commit and execute changes to Github, to download it, please click here. https://git-scm.com/downloads
