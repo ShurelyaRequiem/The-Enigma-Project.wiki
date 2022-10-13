@@ -4,9 +4,9 @@ Github is a developer's tool that holds the code and base assets among other thi
 
 Gitbash is a software to commit and execute changes to Github, to download it, please click here. https://git-scm.com/downloads
 
-There are several commands you want to do before committing your changes, in case you are new to this side of development.
+There are several commands you want to do before committing your changes, in case you are new to this side of development. To start, you will want to copy the HTTPL of the Github Repository, shown under the Code drop down button in the <> Code tab.
 
-What you first want to do is to execute this command; "git clone <Repo Name>"
+What you first want to do is to execute this command; "git clone <HTTPL C&P>"
 After its finished cloning, the next step is to do CD the directory and the files that lead to that cloned Repository.
 If you're not sure on how to get to the file path, you can do LS, which will reveal the file names connected to the most recently CD'd file/folder.
 Once you are inside the repository folder, you can do "LS -a" to reveal your files.
